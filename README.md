@@ -1,4 +1,4 @@
-#  🌫️ Air Quality Measurement Device
+#  Air Quality Measurement Device
 
 Hello everyone! Let me introduce my arduino project
 
@@ -9,19 +9,19 @@ Hello everyone! Let me introduce my arduino project
 This project represents an air quality monitoring device built using an Arduino Mega 2560 development board.
 The system constantly measures key environmental parameters such as:
 
-- 🌡️ Temperature and humidity
+- Temperature and humidity
 
-- 🌫️ Fine air particles (dust, pollen)
+- Fine air particles (dust, pollen)
 
-- ☠️ Polluting gas concentration (PPM)
+- Polluting gas concentration (PPM)
 
 The device includes a buzzer alarm system that alerts the user when critical pollution levels are detected.
 All measurements are displayed on a 16x2 LCD screen, and users can switch between display modes using a button.
 
 ## Components
 
-- [x] Arduino Mega 2560	
-- [x] DSM501A (Fine particle (dust/pollen) sensor)
+- Arduino Mega 2560	
+- DSM501A (Fine particle (dust/pollen) sensor)
 - MQ-135 (Air quality sensor)
 - DHT22	(Temperature and humidity sensor)
 - Active buzzer	
