@@ -34,7 +34,7 @@ All measurements are displayed on a 16x2 LCD screen, and users can switch betwee
 
 ![Ref Image](./electrical_scheme/electrical.png)
 
-## 💡 Functionality
+## Functionality
 
 The LCD screen displays three types of data, which can be switched using the control button.
 
@@ -58,7 +58,7 @@ Humidity: [value] %
 Air: [value] ppm
 
 
-## 🔔 Alarm System
+## Alarm System
 
 The buzzer automatically activates when the system detects high levels of pollutants, regardless of the display mode.
 
@@ -70,12 +70,12 @@ The buzzer automatically activates when the system detects high levels of pollut
 
 ---
 
-## 🔧 Adjustments and Controls
+## Adjustments and Controls
 
 - **LCD contrast** can be adjusted using the potentiometer located to the right of the screen.  
 - The **push button** near the LCD switches between display modes.
 
-## 🧩 Build Stages
+## Build Stages
 
 1. **Prototype creation**  
    All components were first connected on a breadboard for testing and programming.  
